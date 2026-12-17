@@ -121,7 +121,7 @@ export default async function handler(req, res) {
 
   let arizaId;
   try {
-    const saved = saqlaAriza({
+    const saved = await saqlaAriza({
       ism: fullName,
       telefon: phone,
       xizmat: serviceType,
